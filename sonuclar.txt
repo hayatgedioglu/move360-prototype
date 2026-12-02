@@ -1,0 +1,22 @@
+================================================================
+MOVE360 AR-GE PROTOTİPİ - SONUÇLAR (sentetik veri)
+================================================================
+
+1) Süre tahmini (1.500 simüle iş, %25 test)
+   Ortalama mutlak hata - basit ortalama : 4.58 saat
+   Ortalama mutlak hata - gradyan artırma: 1.77 saat
+   İyileşme                              : %61
+   %80 üst sınır tahmininin kapsama oranı: %78
+
+2) Stokastik çizelgeleme (20.000 Monte Carlo senaryosu, 5 ardışık hizmet)
+   Statik takvim (ortalama süre, Gantt) -> taşınma başına kayan randevu: 2.49/4, planlanan bitişi aşma olasılığı %78 (plan 40 saat)
+   Stokastik takvim (%80 tampon)        -> taşınma başına kayan randevu: 1.12/4, planlanan bitişi aşma olasılığı %34 (plan 49 saat)
+
+3) Tedarikçi eşleştirme (20 iş, 8 tedarikçi, 3 gün) - çözüm: optimal
+   'En ucuzu seç' kuralı -> kapasite/takvim ihlali: 14/20 iş, ort. itibar 3.44, ort. mesafe 26.2 km
+   MILP optimizasyonu    -> kapasite/takvim ihlali: 0/20 iş, ort. itibar 4.53, ort. mesafe 14.3 km
+
+4) İtibar puanı (platform ortalaması 4,2)
+   Tedarikçi A (1 yorum)  : basit 5.00  | Bayes 4.27
+   Tedarikçi B (200 yorum): basit 4.74  | Bayes 4.71
+   -> Basit ortalamada A öne geçer; Bayes puanında güvenilir olan B öne geçer.
