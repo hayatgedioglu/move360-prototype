@@ -1,3 +1,5 @@
+R&D proof-of-concept for Move360, a moving-services coordination platform. Compares ML, Monte Carlo scheduling, MILP matching and Bayesian ratings against classical baselines on synthetic data
+
 # Move360 – Ar-Ge Kavram Kanıtı Prototipi
 
 Move360, taşınma sürecindeki birbirine bağımlı hizmetleri (tadilat, temizlik, paketleme, nakliye, montaj) tek takvimde planlayan ve tedarikçileri optimizasyonla eşleştiren bir koordinasyon platformudur.
